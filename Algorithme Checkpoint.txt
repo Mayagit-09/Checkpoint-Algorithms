@@ -1,0 +1,36 @@
+Algorithme Checkpoint
+
+Variables
+    Car : caractère
+    Longueur, NbMots, NbVoyelles : entier
+
+Début
+
+    Longueur ← 0
+    NbMots ← 1
+    NbVoyelles ← 0
+
+    Lire(Car)
+
+    TantQue Car <> '.' Faire
+
+        Longueur ← Longueur + 1
+
+        Si Car = ' ' Alors
+            NbMots ← NbMots + 1
+        FinSi
+
+        Si Car = 'a' Ou Car = 'e' Ou Car = 'i' Ou Car = 'o' Ou Car = 'u' Ou Car = 'y'
+           Ou Car = 'A' Ou Car = 'E' Ou Car = 'I' Ou Car = 'O' Ou Car = 'U' Ou Car = 'Y' Alors
+            NbVoyelles ← NbVoyelles + 1
+        FinSi
+
+        Lire(Car)
+
+    FinTantQue
+
+    Afficher "Longueur de la phrase : ", Longueur
+    Afficher "Nombre de mots : ", NbMots
+    Afficher "Nombre de voyelles : ", NbVoyelles
+
+Fin
